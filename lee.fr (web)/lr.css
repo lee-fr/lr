@@ -1,0 +1,50 @@
+body{
+    background-color: rgb(7, 20, 48);
+    color: rgb(226, 233, 240);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+    
+
+}
+button{
+    background-color: rgb(211, 204, 195);
+    border-radius: 656px;
+    width: 100px;
+    height: 30px;
+
+
+}
+
+.YT{
+    color: red;
+
+}
+.X{
+    color:rgb(21, 117, 117);
+
+}
+.discord{
+    color: blue, red;
+
+
+}
+.IG{
+    color: rgba(221, 142, 155, 0.952);
+
+
+}
+.Merch{
+    color: rgb(5, 5, 22);
+}
+
+button:hover{ 
+    background-color: rgba(0, 255, 255, 0.493);
+    opacity: 0.8;
+    color: bisque;
+
+}
+button:active{
+    background-color: black;
+    
+}
+
